@@ -1,0 +1,6 @@
+method,top1 %,top5 %,top10 %,MRR
+attributes only,49.0,79.0,88.0,0.64
+text only,52.0,64.0,69.0,0.59
+attributes + text,84.0,94.0,96.0,0.88
+images only (on the shortlist),61.0,83.0,91.0,0.7
+full system (shortlist + images),90.0,95.0,97.0,0.93

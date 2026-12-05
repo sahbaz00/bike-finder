@@ -221,6 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-data/
+data/images/
+data/raw/
 .venv/
 .DS_Store
